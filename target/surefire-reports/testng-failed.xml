@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Failed suite [OrangeHRM Parallel Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <parameter name="browserType" value="chrome"/>
+  <test thread-count="3" parallel="tests" name="Dashboard Tests(failed)" verbose="0">
+    <classes>
+      <class name="TestPackage.DashboardTest">
+        <methods>
+          <include name="testTotalEmployeesCountDisplay"/>
+          <include name="testLatestNewsWidgetVisibility"/>
+          <include name="testLeaveRequestsQuickLink"/>
+          <include name="testTimesheetsQuickLink"/>
+          <include name="testLogoutFunctionality"/>
+          <include name="testDashboardPageHeading"/>
+          <include name="testDashboardContainerIsDisplayed"/>
+          <include name="testAssignLeaveQuickLink"/>
+          <include name="tearDown"/>
+          <include name="testDashboardURL"/>
+          <include name="testSidebarNavigationAvailability"/>
+          <include name="testHolidaysWidgetVisibility"/>
+          <include name="testTimeMenuOption"/>
+          <include name="testNewsFeedContainerLoading"/>
+          <include name="testMainContentAreaDisplay"/>
+          <include name="loginToDashboard"/>
+          <include name="testPageHeadingNotEmpty"/>
+          <include name="testCompanyBannerVisibility"/>
+          <include name="testDashboardMenuOption"/>
+          <include name="testMyLeaveQuickLink"/>
+          <include name="testChangePasswordOption"/>
+          <include name="testEmployeesLeaveListAccessibility"/>
+          <include name="testQuickLaunchSectionVisibility"/>
+          <include name="testEmployeeDirectoryQuickLink"/>
+          <include name="testUserProfileIconAccessibility"/>
+          <include name="testStatisticsSectionVisibility"/>
+          <include name="testLeaveMenuOption"/>
+          <include name="testAbsentTodayWidgetVisibility"/>
+          <include name="setUp"/>
+          <include name="testUserProfileDropdownOpening"/>
+          <include name="testPIMMenuOption"/>
+          <include name="testMyTimesheetQuickLink"/>
+          <include name="testEmployeesOnLeaveTodayWidgetVisibility"/>
+        </methods>
+      </class> <!-- TestPackage.DashboardTest -->
+    </classes>
+  </test> <!-- Dashboard Tests(failed) -->
+  <test thread-count="3" parallel="tests" name="PIM Search Tests(failed)" verbose="0">
+    <classes>
+      <class name="TestPackage.PIMTest">
+        <methods>
+          <include name="testSearchEmployeeById"/>
+          <include name="testSearchEmployeeByName"/>
+          <include name="loginAndOpenPIMPage"/>
+          <include name="setUp"/>
+          <include name="testPIMPageNavigationFromMenu"/>
+          <include name="testResetClearsSearchFilters"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- TestPackage.PIMTest -->
+    </classes>
+  </test> <!-- PIM Search Tests(failed) -->
+  <test thread-count="3" parallel="tests" name="Login Tests(failed)" verbose="0">
+    <classes>
+      <class name="TestPackage.LoginTest">
+        <methods>
+          <include name="negativeTest_invalidUsernameAndPassword"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- TestPackage.LoginTest -->
+    </classes>
+  </test> <!-- Login Tests(failed) -->
+</suite> <!-- Failed suite [OrangeHRM Parallel Test Suite] -->

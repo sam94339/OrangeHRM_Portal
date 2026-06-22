@@ -1,0 +1,1544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="38" passed="18" failed="20" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-22T19:30:24 IST" name="OrangeHRM Parallel Test Suite" finished-at="2026-06-22T19:43:02 IST" duration-ms="758072">
+    <groups>
+    </groups>
+    <test started-at="2026-06-22T19:30:24 IST" name="Login Tests" finished-at="2026-06-22T19:30:58 IST" duration-ms="33785">
+      <class name="TestPackage.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:24 IST" name="setUp" finished-at="2026-06-22T19:30:32 IST" duration-ms="8068" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="negativeTest_invalidUsernameAndPassword()[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:32 IST" name="negativeTest_invalidUsernameAndPassword" finished-at="2026-06-22T19:30:35 IST" duration-ms="2372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeTest_invalidUsernameAndPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:35 IST" name="tearDown" finished-at="2026-06-22T19:30:35 IST" duration-ms="482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:35 IST" name="setUp" finished-at="2026-06-22T19:30:40 IST" duration-ms="4597" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="negativeTest_invalidUsernameValidPassword()[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:40 IST" name="negativeTest_invalidUsernameValidPassword" finished-at="2026-06-22T19:30:43 IST" duration-ms="2893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeTest_invalidUsernameValidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:43 IST" name="tearDown" finished-at="2026-06-22T19:30:43 IST" duration-ms="399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:43 IST" name="setUp" finished-at="2026-06-22T19:30:47 IST" duration-ms="3548" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="negativeTest_validUsernameInvalidPassword()[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:47 IST" name="negativeTest_validUsernameInvalidPassword" finished-at="2026-06-22T19:30:49 IST" duration-ms="2755" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeTest_validUsernameInvalidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:49 IST" name="tearDown" finished-at="2026-06-22T19:30:50 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:50 IST" name="setUp" finished-at="2026-06-22T19:30:54 IST" duration-ms="3842" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="positiveTest_validUsernameAndPassword()[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:54 IST" name="positiveTest_validUsernameAndPassword" finished-at="2026-06-22T19:30:58 IST" duration-ms="3936" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- positiveTest_validUsernameAndPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.LoginTest@3754a4bf]" started-at="2026-06-22T19:30:58 IST" name="tearDown" finished-at="2026-06-22T19:30:58 IST" duration-ms="485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestPackage.LoginTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-06-22T19:30:24 IST" name="PIM Search Tests" finished-at="2026-06-22T19:31:33 IST" duration-ms="68561">
+      <class name="TestPackage.PIMTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:24 IST" name="setUp" finished-at="2026-06-22T19:30:32 IST" duration-ms="8090" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndOpenPIMPage()[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:32 IST" name="loginAndOpenPIMPage" finished-at="2026-06-22T19:30:37 IST" duration-ms="4940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndOpenPIMPage -->
+        <test-method signature="testPIMPageNavigationFromMenu()[pri:1, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:37 IST" name="testPIMPageNavigationFromMenu" description="Verify user can navigate to PIM page from menu" finished-at="2026-06-22T19:30:37 IST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPIMPageNavigationFromMenu -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:37 IST" name="tearDown" finished-at="2026-06-22T19:30:38 IST" duration-ms="370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:38 IST" name="setUp" finished-at="2026-06-22T19:30:41 IST" duration-ms="3637" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndOpenPIMPage()[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:41 IST" name="loginAndOpenPIMPage" finished-at="2026-06-22T19:30:46 IST" duration-ms="4611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndOpenPIMPage -->
+        <test-method signature="testSearchEmployeeById()[pri:2, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:46 IST" name="testSearchEmployeeById" description="Verify PIM search works with employee id" finished-at="2026-06-22T19:30:48 IST" duration-ms="1946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchEmployeeById -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:48 IST" name="tearDown" finished-at="2026-06-22T19:30:48 IST" duration-ms="263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:48 IST" name="setUp" finished-at="2026-06-22T19:30:53 IST" duration-ms="4904" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndOpenPIMPage()[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:53 IST" name="loginAndOpenPIMPage" finished-at="2026-06-22T19:30:59 IST" duration-ms="6287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndOpenPIMPage -->
+        <test-method signature="testSearchEmployeeByName()[pri:3, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:30:59 IST" name="testSearchEmployeeByName" description="Verify PIM search works with employee name" finished-at="2026-06-22T19:31:23 IST" duration-ms="23458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchEmployeeByName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:31:23 IST" name="tearDown" finished-at="2026-06-22T19:31:23 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:31:23 IST" name="setUp" finished-at="2026-06-22T19:31:27 IST" duration-ms="3508" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndOpenPIMPage()[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:31:27 IST" name="loginAndOpenPIMPage" finished-at="2026-06-22T19:31:31 IST" duration-ms="4186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndOpenPIMPage -->
+        <test-method signature="testResetClearsSearchFilters()[pri:4, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:31:31 IST" name="testResetClearsSearchFilters" description="Verify reset clears PIM search criteria" finished-at="2026-06-22T19:31:33 IST" duration-ms="1626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResetClearsSearchFilters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.PIMTest@21b2e768]" started-at="2026-06-22T19:31:33 IST" name="tearDown" finished-at="2026-06-22T19:31:33 IST" duration-ms="240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestPackage.PIMTest -->
+    </test> <!-- PIM Search Tests -->
+    <test started-at="2026-06-22T19:30:24 IST" name="Dashboard Tests" finished-at="2026-06-22T19:43:02 IST" duration-ms="758072">
+      <class name="TestPackage.DashboardTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:24 IST" name="setUp" finished-at="2026-06-22T19:30:32 IST" duration-ms="7619" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:32 IST" name="loginToDashboard" finished-at="2026-06-22T19:30:34 IST" duration-ms="2184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testDashboardPageHeading()[pri:1, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:34 IST" name="testDashboardPageHeading" description="Verify Dashboard page heading is displayed correctly" finished-at="2026-06-22T19:30:35 IST" duration-ms="582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardPageHeading -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:35 IST" name="tearDown" finished-at="2026-06-22T19:30:35 IST" duration-ms="516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:35 IST" name="setUp" finished-at="2026-06-22T19:30:40 IST" duration-ms="4603" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:40 IST" name="loginToDashboard" finished-at="2026-06-22T19:30:42 IST" duration-ms="2518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testDashboardContainerIsDisplayed()[pri:2, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:42 IST" name="testDashboardContainerIsDisplayed" description="Verify dashboard container element is displayed" finished-at="2026-06-22T19:30:52 IST" duration-ms="10071" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for presence of element located by: By.xpath: //div[@class='orangehrm-dashboard-container'] (tried for 10 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@class='orangehrm-dashboard-container'] (tried for 10 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+at Pages.DashBoard.getDashboardContainer(DashBoard.java:206)
+at TestPackage.DashboardTest.testDashboardContainerIsDisplayed(DashboardTest.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='orangehrm-dashboard-container']"}
+  (Session info: chrome=149.0.7827.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [69939bd0373c2ec3e21352dce095d737, findElement {using=xpath, value=//div[@class='orangehrm-dashboard-container']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.54, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\CODECL~2\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55433}, goog:processID: 33860, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55433/devtoo..., se:cdpVersion: 149.0.7827.54, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 69939bd0373c2ec3e21352dce095d737
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:171)
+at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:168)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:205)
+... 22 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardContainerIsDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:53 IST" name="tearDown" finished-at="2026-06-22T19:30:53 IST" duration-ms="444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:53 IST" name="setUp" finished-at="2026-06-22T19:30:57 IST" duration-ms="4126" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:30:57 IST" name="loginToDashboard" finished-at="2026-06-22T19:31:01 IST" duration-ms="3616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testDashboardURL()[pri:3, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:31:01 IST" name="testDashboardURL" description="Verify dashboard URL is correct" finished-at="2026-06-22T19:31:01 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardURL -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:31:01 IST" name="tearDown" finished-at="2026-06-22T19:31:01 IST" duration-ms="237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:31:01 IST" name="setUp" finished-at="2026-06-22T19:31:05 IST" duration-ms="3817" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:31:05 IST" name="loginToDashboard" finished-at="2026-06-22T19:31:07 IST" duration-ms="1982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testQuickLaunchSectionVisibility()[pri:4, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:31:07 IST" name="testQuickLaunchSectionVisibility" description="Verify Quick Launch section is visible" finished-at="2026-06-22T19:31:38 IST" duration-ms="30594" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Quick Launch section is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Quick Launch')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Quick Launch section is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Quick Launch')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testQuickLaunchSectionVisibility(DashboardTest.java:81)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testQuickLaunchSectionVisibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:31:38 IST" name="tearDown" finished-at="2026-06-22T19:31:38 IST" duration-ms="314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:31:38 IST" name="setUp" finished-at="2026-06-22T19:31:42 IST" duration-ms="3814" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:31:42 IST" name="loginToDashboard" finished-at="2026-06-22T19:31:44 IST" duration-ms="1823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testAssignLeaveQuickLink()[pri:5, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:31:44 IST" name="testAssignLeaveQuickLink" description="Verify Assign Leave quick link is visible and clickable" finished-at="2026-06-22T19:32:14 IST" duration-ms="30574" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Assign Leave link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'Assign Leave')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Assign Leave link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'Assign Leave')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testAssignLeaveQuickLink(DashboardTest.java:98)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAssignLeaveQuickLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:32:14 IST" name="tearDown" finished-at="2026-06-22T19:32:15 IST" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:32:15 IST" name="setUp" finished-at="2026-06-22T19:32:18 IST" duration-ms="3348" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:32:18 IST" name="loginToDashboard" finished-at="2026-06-22T19:32:20 IST" duration-ms="1828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testLeaveRequestsQuickLink()[pri:6, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:32:20 IST" name="testLeaveRequestsQuickLink" description="Verify Leave Requests quick link is visible and clickable" finished-at="2026-06-22T19:32:50 IST" duration-ms="30614" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Leave Requests link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'Leave Requests')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Leave Requests link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'Leave Requests')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testLeaveRequestsQuickLink(DashboardTest.java:115)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLeaveRequestsQuickLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:32:51 IST" name="tearDown" finished-at="2026-06-22T19:32:51 IST" duration-ms="248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:32:51 IST" name="setUp" finished-at="2026-06-22T19:32:54 IST" duration-ms="3429" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:32:54 IST" name="loginToDashboard" finished-at="2026-06-22T19:32:56 IST" duration-ms="1885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testTimesheetsQuickLink()[pri:7, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:32:56 IST" name="testTimesheetsQuickLink" description="Verify Timesheets quick link is visible and clickable" finished-at="2026-06-22T19:33:27 IST" duration-ms="30653" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Timesheets link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'Timesheets')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Timesheets link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'Timesheets')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testTimesheetsQuickLink(DashboardTest.java:132)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTimesheetsQuickLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:33:27 IST" name="tearDown" finished-at="2026-06-22T19:33:27 IST" duration-ms="257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:33:27 IST" name="setUp" finished-at="2026-06-22T19:33:31 IST" duration-ms="3317" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:33:31 IST" name="loginToDashboard" finished-at="2026-06-22T19:33:32 IST" duration-ms="1809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testMyLeaveQuickLink()[pri:8, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:33:32 IST" name="testMyLeaveQuickLink" description="Verify My Leave quick link is visible and clickable" finished-at="2026-06-22T19:34:03 IST" duration-ms="30606" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[My Leave link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'My Leave')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: My Leave link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'My Leave')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testMyLeaveQuickLink(DashboardTest.java:149)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMyLeaveQuickLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:34:03 IST" name="tearDown" finished-at="2026-06-22T19:34:03 IST" duration-ms="247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:34:03 IST" name="setUp" finished-at="2026-06-22T19:34:08 IST" duration-ms="4433" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:34:08 IST" name="loginToDashboard" finished-at="2026-06-22T19:34:10 IST" duration-ms="1895" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testMyTimesheetQuickLink()[pri:9, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:34:10 IST" name="testMyTimesheetQuickLink" description="Verify My Timesheet quick link is visible and clickable" finished-at="2026-06-22T19:34:40 IST" duration-ms="30653" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[My Timesheet link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'My Timesheet')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: My Timesheet link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'My Timesheet')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testMyTimesheetQuickLink(DashboardTest.java:166)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMyTimesheetQuickLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:34:40 IST" name="tearDown" finished-at="2026-06-22T19:34:41 IST" duration-ms="386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:34:41 IST" name="setUp" finished-at="2026-06-22T19:34:44 IST" duration-ms="3201" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:34:44 IST" name="loginToDashboard" finished-at="2026-06-22T19:34:46 IST" duration-ms="2004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testEmployeeDirectoryQuickLink()[pri:10, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:34:46 IST" name="testEmployeeDirectoryQuickLink" description="Verify Employee Directory quick link is visible and clickable" finished-at="2026-06-22T19:35:17 IST" duration-ms="30583" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Employee Directory link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'Employee Directory')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Employee Directory link is not accessible: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[contains(text(), 'Employee Directory')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testEmployeeDirectoryQuickLink(DashboardTest.java:183)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmployeeDirectoryQuickLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:35:17 IST" name="tearDown" finished-at="2026-06-22T19:35:17 IST" duration-ms="243" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:35:17 IST" name="setUp" finished-at="2026-06-22T19:35:20 IST" duration-ms="3448" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:35:20 IST" name="loginToDashboard" finished-at="2026-06-22T19:35:22 IST" duration-ms="1781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testEmployeesOnLeaveTodayWidgetVisibility()[pri:11, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:35:22 IST" name="testEmployeesOnLeaveTodayWidgetVisibility" description="Verify Employees on Leave Today widget is visible" finished-at="2026-06-22T19:35:53 IST" duration-ms="30643" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Employees on Leave Today widget is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Employees on Leave Today')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Employees on Leave Today widget is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Employees on Leave Today')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testEmployeesOnLeaveTodayWidgetVisibility(DashboardTest.java:201)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmployeesOnLeaveTodayWidgetVisibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:35:53 IST" name="tearDown" finished-at="2026-06-22T19:35:53 IST" duration-ms="246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:35:53 IST" name="setUp" finished-at="2026-06-22T19:35:57 IST" duration-ms="3841" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:35:57 IST" name="loginToDashboard" finished-at="2026-06-22T19:35:59 IST" duration-ms="2064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testEmployeesLeaveListAccessibility()[pri:12, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:35:59 IST" name="testEmployeesLeaveListAccessibility" description="Verify employee leave list is accessible" finished-at="2026-06-22T19:36:20 IST" duration-ms="20596" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Employee leave list is not accessible: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@class='orangehrm-leave-today-list'] (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Employee leave list is not accessible: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@class='orangehrm-leave-today-list'] (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testEmployeesLeaveListAccessibility(DashboardTest.java:218)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmployeesLeaveListAccessibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:36:20 IST" name="tearDown" finished-at="2026-06-22T19:36:20 IST" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:36:20 IST" name="setUp" finished-at="2026-06-22T19:36:23 IST" duration-ms="3077" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:36:23 IST" name="loginToDashboard" finished-at="2026-06-22T19:36:25 IST" duration-ms="1788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testLatestNewsWidgetVisibility()[pri:13, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:36:25 IST" name="testLatestNewsWidgetVisibility" description="Verify Latest News widget is visible" finished-at="2026-06-22T19:36:56 IST" duration-ms="30633" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Latest News widget is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Latest News')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Latest News widget is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Latest News')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testLatestNewsWidgetVisibility(DashboardTest.java:234)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLatestNewsWidgetVisibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:36:56 IST" name="tearDown" finished-at="2026-06-22T19:36:56 IST" duration-ms="240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:36:56 IST" name="setUp" finished-at="2026-06-22T19:37:00 IST" duration-ms="3451" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:37:00 IST" name="loginToDashboard" finished-at="2026-06-22T19:37:01 IST" duration-ms="1773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testNewsFeedContainerLoading()[pri:14, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:37:01 IST" name="testNewsFeedContainerLoading" description="Verify news feed container is loaded" finished-at="2026-06-22T19:37:22 IST" duration-ms="20589" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[News feed container is not loaded: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@class='orangehrm-feed-list'] (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: News feed container is not loaded: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@class='orangehrm-feed-list'] (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testNewsFeedContainerLoading(DashboardTest.java:251)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNewsFeedContainerLoading -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:37:22 IST" name="tearDown" finished-at="2026-06-22T19:37:22 IST" duration-ms="252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:37:22 IST" name="setUp" finished-at="2026-06-22T19:37:26 IST" duration-ms="3319" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:37:26 IST" name="loginToDashboard" finished-at="2026-06-22T19:37:28 IST" duration-ms="2002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testHolidaysWidgetVisibility()[pri:15, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:37:28 IST" name="testHolidaysWidgetVisibility" description="Verify Holidays widget is visible" finished-at="2026-06-22T19:37:58 IST" duration-ms="30602" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Holidays widget is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Holidays')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Holidays widget is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Holidays')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testHolidaysWidgetVisibility(DashboardTest.java:267)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHolidaysWidgetVisibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:37:58 IST" name="tearDown" finished-at="2026-06-22T19:37:59 IST" duration-ms="240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:37:59 IST" name="setUp" finished-at="2026-06-22T19:38:02 IST" duration-ms="3386" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:38:02 IST" name="loginToDashboard" finished-at="2026-06-22T19:38:04 IST" duration-ms="1935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testAbsentTodayWidgetVisibility()[pri:16, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:38:04 IST" name="testAbsentTodayWidgetVisibility" description="Verify Absent Today widget is visible" finished-at="2026-06-22T19:38:35 IST" duration-ms="30617" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Absent Today widget is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Absent Today')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Absent Today widget is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h5[contains(text(), 'Absent Today')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testAbsentTodayWidgetVisibility(DashboardTest.java:283)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAbsentTodayWidgetVisibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:38:35 IST" name="tearDown" finished-at="2026-06-22T19:38:35 IST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:38:35 IST" name="setUp" finished-at="2026-06-22T19:38:40 IST" duration-ms="5256" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:38:40 IST" name="loginToDashboard" finished-at="2026-06-22T19:38:46 IST" duration-ms="5494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testCompanyBannerVisibility()[pri:17, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:38:46 IST" name="testCompanyBannerVisibility" description="Verify company banner is displayed" finished-at="2026-06-22T19:39:16 IST" duration-ms="30694" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Company banner is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='orangehrm-company-banner']' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Company banner is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='orangehrm-company-banner']' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testCompanyBannerVisibility(DashboardTest.java:299)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCompanyBannerVisibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:39:17 IST" name="tearDown" finished-at="2026-06-22T19:39:17 IST" duration-ms="364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:39:17 IST" name="setUp" finished-at="2026-06-22T19:39:20 IST" duration-ms="3418" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:39:20 IST" name="loginToDashboard" finished-at="2026-06-22T19:39:23 IST" duration-ms="2340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testStatisticsSectionVisibility()[pri:18, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:39:23 IST" name="testStatisticsSectionVisibility" description="Verify employee statistics section is visible" finished-at="2026-06-22T19:39:53 IST" duration-ms="30653" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Statistics section is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='orangehrm-stats']' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Statistics section is not visible: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='orangehrm-stats']' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testStatisticsSectionVisibility(DashboardTest.java:317)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStatisticsSectionVisibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:39:54 IST" name="tearDown" finished-at="2026-06-22T19:39:54 IST" duration-ms="511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:39:54 IST" name="setUp" finished-at="2026-06-22T19:39:59 IST" duration-ms="4511" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:39:59 IST" name="loginToDashboard" finished-at="2026-06-22T19:40:03 IST" duration-ms="3819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testTotalEmployeesCountDisplay()[pri:19, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:40:03 IST" name="testTotalEmployeesCountDisplay" description="Verify total employees count is displayed" finished-at="2026-06-22T19:40:33 IST" duration-ms="30590" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Total employees count is not displayed correctly: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //span[@class='orangehrm-stat-value']' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Total employees count is not displayed correctly: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //span[@class='orangehrm-stat-value']' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testTotalEmployeesCountDisplay(DashboardTest.java:335)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTotalEmployeesCountDisplay -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:40:33 IST" name="tearDown" finished-at="2026-06-22T19:40:34 IST" duration-ms="342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:40:34 IST" name="setUp" finished-at="2026-06-22T19:40:37 IST" duration-ms="3388" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:40:37 IST" name="loginToDashboard" finished-at="2026-06-22T19:40:40 IST" duration-ms="2381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testUserProfileIconAccessibility()[pri:20, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:40:40 IST" name="testUserProfileIconAccessibility" description="Verify user profile icon is accessible" finished-at="2026-06-22T19:40:40 IST" duration-ms="642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserProfileIconAccessibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:40:40 IST" name="tearDown" finished-at="2026-06-22T19:40:40 IST" duration-ms="229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:40:40 IST" name="setUp" finished-at="2026-06-22T19:40:44 IST" duration-ms="3214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:40:44 IST" name="loginToDashboard" finished-at="2026-06-22T19:40:46 IST" duration-ms="2348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testUserProfileDropdownOpening()[pri:21, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:40:46 IST" name="testUserProfileDropdownOpening" description="Verify user profile dropdown can be opened" finished-at="2026-06-22T19:41:17 IST" duration-ms="31349" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[User profile dropdown could not be opened: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='oxd-userdropdown']' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: User profile dropdown could not be opened: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='oxd-userdropdown']' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testUserProfileDropdownOpening(DashboardTest.java:371)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserProfileDropdownOpening -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:18 IST" name="tearDown" finished-at="2026-06-22T19:41:18 IST" duration-ms="380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:18 IST" name="setUp" finished-at="2026-06-22T19:41:22 IST" duration-ms="3632" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:22 IST" name="loginToDashboard" finished-at="2026-06-22T19:41:24 IST" duration-ms="2310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testDashboardMenuOption()[pri:22, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:24 IST" name="testDashboardMenuOption" description="Verify Dashboard menu option is accessible" finished-at="2026-06-22T19:41:25 IST" duration-ms="783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardMenuOption -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:25 IST" name="tearDown" finished-at="2026-06-22T19:41:25 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:25 IST" name="setUp" finished-at="2026-06-22T19:41:28 IST" duration-ms="3459" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:28 IST" name="loginToDashboard" finished-at="2026-06-22T19:41:31 IST" duration-ms="2493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testPIMMenuOption()[pri:23, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:31 IST" name="testPIMMenuOption" description="Verify PIM menu option is accessible" finished-at="2026-06-22T19:41:31 IST" duration-ms="561" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPIMMenuOption -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:31 IST" name="tearDown" finished-at="2026-06-22T19:41:32 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:32 IST" name="setUp" finished-at="2026-06-22T19:41:35 IST" duration-ms="3583" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:35 IST" name="loginToDashboard" finished-at="2026-06-22T19:41:38 IST" duration-ms="2349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testLeaveMenuOption()[pri:24, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:38 IST" name="testLeaveMenuOption" description="Verify Leave menu option is accessible" finished-at="2026-06-22T19:41:38 IST" duration-ms="711" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLeaveMenuOption -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:38 IST" name="tearDown" finished-at="2026-06-22T19:41:39 IST" duration-ms="231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:39 IST" name="setUp" finished-at="2026-06-22T19:41:42 IST" duration-ms="3203" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:42 IST" name="loginToDashboard" finished-at="2026-06-22T19:41:44 IST" duration-ms="2371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testTimeMenuOption()[pri:25, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:44 IST" name="testTimeMenuOption" description="Verify Time menu option is accessible" finished-at="2026-06-22T19:41:45 IST" duration-ms="707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTimeMenuOption -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:45 IST" name="tearDown" finished-at="2026-06-22T19:41:45 IST" duration-ms="207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:45 IST" name="setUp" finished-at="2026-06-22T19:41:48 IST" duration-ms="3210" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:48 IST" name="loginToDashboard" finished-at="2026-06-22T19:41:50 IST" duration-ms="2247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testLogoutFunctionality()[pri:26, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:50 IST" name="testLogoutFunctionality" description="Verify logout functionality works correctly" finished-at="2026-06-22T19:41:53 IST" duration-ms="2623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogoutFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:53 IST" name="tearDown" finished-at="2026-06-22T19:41:53 IST" duration-ms="274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:53 IST" name="setUp" finished-at="2026-06-22T19:41:56 IST" duration-ms="3044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:56 IST" name="loginToDashboard" finished-at="2026-06-22T19:41:59 IST" duration-ms="2256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testChangePasswordOption()[pri:27, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:41:59 IST" name="testChangePasswordOption" description="Verify Change Password option is accessible" finished-at="2026-06-22T19:42:00 IST" duration-ms="1729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testChangePasswordOption -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:00 IST" name="tearDown" finished-at="2026-06-22T19:42:01 IST" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:01 IST" name="setUp" finished-at="2026-06-22T19:42:04 IST" duration-ms="3095" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:04 IST" name="loginToDashboard" finished-at="2026-06-22T19:42:06 IST" duration-ms="2141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testPageHeadingNotEmpty()[pri:28, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:06 IST" name="testPageHeadingNotEmpty" description="Verify page heading text is not empty" finished-at="2026-06-22T19:42:16 IST" duration-ms="10066" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Page heading text verification failed: no such element: Unable to locate element: {"method":"xpath","selector":"//h1[@class='oxd-text oxd-text--h1']"}
+  (Session info: chrome=149.0.7827.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3d5f21249f4ea01fb60abcb1127eed9e, findElement {using=xpath, value=//h1[@class='oxd-text oxd-text--h1']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.54, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\CODECL~2\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59744}, goog:processID: 2144, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59744/devtoo..., se:cdpVersion: 149.0.7827.54, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3d5f21249f4ea01fb60abcb1127eed9e]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Page heading text verification failed: no such element: Unable to locate element: {"method":"xpath","selector":"//h1[@class='oxd-text oxd-text--h1']"}
+  (Session info: chrome=149.0.7827.54)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3d5f21249f4ea01fb60abcb1127eed9e, findElement {using=xpath, value=//h1[@class='oxd-text oxd-text--h1']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.54, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\CODECL~2\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59744}, goog:processID: 2144, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59744/devtoo..., se:cdpVersion: 149.0.7827.54, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3d5f21249f4ea01fb60abcb1127eed9e
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testPageHeadingNotEmpty(DashboardTest.java:497)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPageHeadingNotEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:16 IST" name="tearDown" finished-at="2026-06-22T19:42:17 IST" duration-ms="345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:17 IST" name="setUp" finished-at="2026-06-22T19:42:20 IST" duration-ms="3802" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:20 IST" name="loginToDashboard" finished-at="2026-06-22T19:42:23 IST" duration-ms="2943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testSidebarNavigationAvailability()[pri:29, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:23 IST" name="testSidebarNavigationAvailability" description="Verify sidebar navigation is available" finished-at="2026-06-22T19:42:54 IST" duration-ms="30607" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Sidebar navigation is not available: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //nav[@class='oxd-navbar']' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Sidebar navigation is not available: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //nav[@class='oxd-navbar']' (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.Assert.fail(Assert.java:111)
+at TestPackage.DashboardTest.testSidebarNavigationAvailability(DashboardTest.java:513)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSidebarNavigationAvailability -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:54 IST" name="tearDown" finished-at="2026-06-22T19:42:55 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:55 IST" name="setUp" finished-at="2026-06-22T19:42:58 IST" duration-ms="3772" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginToDashboard()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:42:58 IST" name="loginToDashboard" finished-at="2026-06-22T19:43:01 IST" duration-ms="3011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToDashboard -->
+        <test-method signature="testMainContentAreaDisplay()[pri:30, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:43:01 IST" name="testMainContentAreaDisplay" description="Verify main content area is displayed" finished-at="2026-06-22T19:43:02 IST" duration-ms="709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMainContentAreaDisplay -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.DashboardTest@1190200a]" started-at="2026-06-22T19:43:02 IST" name="tearDown" finished-at="2026-06-22T19:43:02 IST" duration-ms="354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestPackage.DashboardTest -->
+    </test> <!-- Dashboard Tests -->
+  </suite> <!-- OrangeHRM Parallel Test Suite -->
+</testng-results>
