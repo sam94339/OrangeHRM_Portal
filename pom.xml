@@ -47,6 +47,10 @@
         <artifactId>maven-surefire-plugin</artifactId>
         <version>3.0.0-M5</version>
         <configuration>
+        <systemPropertyVariables>
+            <browser>chrome</browser>
+            <selenium.grid.enabled>false</selenium.grid.enabled>
+        </systemPropertyVariables>
           <suiteXmlFiles>
             <suiteXmlFile>testng-parallel.xml</suiteXmlFile>
           </suiteXmlFiles>
